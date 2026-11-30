@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://celimedicinaocupacional.com.br/sitemap.xml

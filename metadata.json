@@ -1,0 +1,6 @@
+{
+  "name": "MedPerícia — Perícias Médicas Especializadas",
+  "description": "Plataforma institucional, formulário inteligente de atendimento, painel administrativo e portal do cliente para perícias médicas judiciais, assistência técnica e pareceres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
