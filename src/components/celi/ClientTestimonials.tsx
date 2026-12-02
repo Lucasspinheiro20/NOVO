@@ -168,7 +168,7 @@ export const ClientTestimonials: React.FC = () => {
   return (
     <section
       aria-labelledby="celi-testimonials-heading"
-      className="max-w-7xl mx-auto px-4 sm:px-6 pt-16 lg:pt-20"
+      className="max-w-7xl mx-auto px-4 sm:px-6 pt-12 lg:pt-16 pb-4 lg:pb-6"
     >
       <div className="bg-white border border-slate-200 rounded-xl p-6 sm:p-10 space-y-8">
         {/* Section Header */}
