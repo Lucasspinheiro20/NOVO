@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useEffect, useState } from 'react';
+import React, { createContext, useContext, useEffect, useRef, useState } from 'react';
 import {
   CELI_CONFIG,
   INITIAL_DEMO_QUOTES,
@@ -97,6 +97,7 @@ export const CeliProvider: React.FC<{ children: React.ReactNode }> = ({ children
     loadJson<GoogleReviewItem[]>(REVIEWS_STORAGE_KEY, [])
   );
   const [whatsappComposerOpen, setWhatsappComposerOpen] = useState(false);
+  const hasTrackedInitialRoute = useRef(false);
 
   useEffect(() => {
     const handlePopState = () => {
@@ -129,6 +130,20 @@ export const CeliProvider: React.FC<{ children: React.ReactNode }> = ({ children
     const canonical = document.querySelector('link[rel="canonical"]');
     if (canonical) {
       canonical.setAttribute('href', `${CELI_CONFIG.domain}${route === '/' ? '/' : route}`);
+    }
+
+    if (hasTrackedInitialRoute.current) {
+      const w = window as Window & {
+        gtag?: (...args: unknown[]) => void;
+      };
+      if (typeof w.gtag === 'function') {
+        w.gtag('config', 'AW-17988760900', {
+          page_path: route,
+          page_title: meta.title,
+        });
+      }
+    } else {
+      hasTrackedInitialRoute.current = true;
     }
   }, [route]);
 
