@@ -9,7 +9,7 @@ import {
 
 export const CELI_ASSETS = {
   logoDefault: '/assets/clinic/celimed-logo.png',
-  logoOriginal: '/assets/aistudio/1776087554504_0fb3273f.jpg',
+  logoOriginal: '/assets/aistudio/LOGO_-_CELIMEDICINA_3d2186a8.png',
   clinicConsultorio: '/assets/clinic/consultorio.jpg',
   clinicExamesComplementares: '/assets/clinic/exames-complementares.jpg',
   clinicAudiometria: '/assets/clinic/audiometria.jpg',
